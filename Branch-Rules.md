@@ -1,5 +1,3 @@
-# Branch Rules
-
 > [!NOTE]
 > This project started before we learned anything about branches. Different branches were used after we were done with this project.
 
