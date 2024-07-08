@@ -1,0 +1,1 @@
+[GoToTheWikiHomePage](https://github.com/merlijn1411/SDGA22/wiki)
