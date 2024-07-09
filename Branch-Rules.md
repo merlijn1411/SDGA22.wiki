@@ -6,7 +6,7 @@
 
 ![Image of Git branches](https://media.geeksforgeeks.org/wp-content/uploads/20220214111206/gitFlow.jpg)
 
-I work in 5 different branches:
+We work in 5 different branches:
 1. Main
 2. Develop
 3. Feature
